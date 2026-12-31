@@ -16,10 +16,10 @@ MFRC522 rfid(SS_PIN, RST_PIN);
 // LiquidCrystal_I2C lcd(0x27, 16, 2); // <-- [LCD] Hapus // jika dipasang LCD (Coba 0x3F jika 0x27 gagal)
 
 // --- KREDENSIAL WIFI & FIREBASE ---
-const char* ssid = "A";
-const char* password = "12341234";
+const char* ssid = "SSID";
+const char* password = "PASS";
 
-const String FIREBASE_HOST = "https://rfid-absensi-5de41-default-rtdb.asia-southeast1.firebasedatabase.app";
+const String FIREBASE_HOST = "";
 
 // Fungsi Bunyi Buzzer
 void beepBuzzer(int durasi, int jumlah) {
