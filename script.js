@@ -1,15 +1,15 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
-import { getDatabase, ref, onChildAdded, get, child, update, remove } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+import { initializeApp } from "";
+import { getDatabase, ref, onChildAdded, get, child, update, remove } from "";
 
 // 1. Firebase Config
 const firebaseConfig = {
-  apiKey: "AIzaSyA8IO9dpmxc1sBv5eANKQSjnPDW_KSASBM",
-  authDomain: "rfid-absensi-5de41.firebaseapp.com",
-  databaseURL: "https://rfid-absensi-5de41-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "rfid-absensi-5de41",
-  storageBucket: "rfid-absensi-5de41.firebasestorage.app",
-  messagingSenderId: "10356419141",
-  appId: "1:10356419141:web:6cee7c70a80a0ddc9b912c"
+  apiKey: "",
+  authDomain: "",
+  databaseURL: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: ""
 };
 
 const app = initializeApp(firebaseConfig);
